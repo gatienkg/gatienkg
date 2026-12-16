@@ -22,6 +22,7 @@ I'm a cybersecurity graduate with a **Bachelor of Science in Cybersecurity and I
 I use hands-on labs and technical projects to practice how security teams identify suspicious activity, investigate alerts, correlate evidence, document findings, and recommend appropriate response actions. My learning includes working with SIEM platforms, endpoint and network security concepts, and established frameworks such as MITRE ATT&CK and NIST.
 
 - 🎓 B.S. in Cybersecurity and Information Assurance — WGU
+- 🎓 A.S. in Business administration — Ivy Tech Community College
 - 🛡️ Career focus: SOC Analyst (Tier 1 / Tier 2)
 - 🔎 Interests: alert investigation, threat detection, incident response, and security monitoring
 - 📊 SIEM/query focus: Microsoft Sentinel, KQL, and Splunk SPL
